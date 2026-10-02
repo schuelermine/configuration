@@ -7,7 +7,7 @@
     xhmm.url = "github:schuelermine/xhmm/b0";
     fenix.url = "github:nix-community/fenix";
     disko.url = "github:nix-community/disko";
-    lanzaboote.url = "github:nix-community/lanzaboote/v1.1.0";
+    lanzaboote.url = "github:nix-community/lanzaboote/v1.2.0";
 
     infuse-nix.url = "git+https://codeberg.org/amjoseph/infuse.nix.git?rev=364ea18b5611b5fd6a6acd7151411b430a70e194";
     infuse-nix.flake = false;
