@@ -111,17 +111,17 @@
     "just-the-browser": {
       "flake": false,
       "locked": {
-        "lastModified": 1779664173,
-        "narHash": "sha256-+Pt/gBmOBCax9+mzh+BCLPVRC/55nknxp4kWvJmxh+o=",
+        "lastModified": 1789511044,
+        "narHash": "sha256-c8IgOPFpVEsvzyqhJ6ag6uW9cEgNBiAwU/eFPWTLUQ8=",
         "owner": "corbindavenport",
         "repo": "just-the-browser",
-        "rev": "e98f59c8fb73e8e5f0d5cb9c13e2a2edc3335daa",
+        "rev": "ac78cfec5cdb07268568dfa148bf8ce5c56460e5",
         "type": "github"
       },
       "original": {
         "owner": "corbindavenport",
         "repo": "just-the-browser",
-        "rev": "e98f59c8fb73e8e5f0d5cb9c13e2a2edc3335daa",
+        "rev": "ac78cfec5cdb07268568dfa148bf8ce5c56460e5",
         "type": "github"
       }
     },
