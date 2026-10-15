@@ -48,7 +48,7 @@ import ../mkMerge${"'"}.nix lib [
       settings = {
         main = {
           font = "${config.gnome.monospaceFont.name}:size=${builtins.toString config.gnome.monospaceFont.size}";
-          initial-window-size-chars = "90x25";
+          initial-window-size-chars = "110x35";
           gamma-correct-blending = true;
           pad = "5x5 center";
         };
