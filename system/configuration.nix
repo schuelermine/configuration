@@ -283,7 +283,7 @@ import ../mkMerge${"'"}.nix lib [
       gnome-feeds
       bazaar
       eyedropper
-      # handbrake
+      handbrake
       constrict
       cine
       mpv'
