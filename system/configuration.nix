@@ -282,7 +282,6 @@ import ../mkMerge${"'"}.nix lib [
       gnome-tweaks
       gnome-feeds
       bazaar
-      apostrophe
       eyedropper
       # handbrake
       constrict
