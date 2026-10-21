@@ -257,7 +257,7 @@ import ../mkMerge${"'"}.nix lib [
     in with pkgs; [
       libnotify # required for foot notification support
       foot
-      amberol
+      # amberol
       dconf-editor
       firefox'
       foliate
@@ -283,7 +283,7 @@ import ../mkMerge${"'"}.nix lib [
       gnome-feeds
       bazaar
       eyedropper
-      handbrake
+      # handbrake
       constrict
       cine
       mpv'
