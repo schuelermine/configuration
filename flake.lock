@@ -22,11 +22,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792522401,
-        "narHash": "sha256-r3C+5Gk2ex6Q2ZX3tgTbOHyKBYLYD+bmunnvebErqZA=",
+        "lastModified": 1792526520,
+        "narHash": "sha256-3hSJlv8mUVnZPMWK2+CM7a9O+nR6Z4mCh27NfLCmTPc=",
         "owner": "nix-community",
         "repo": "disko",
-        "rev": "fb50c22daa522e9a155ff18f9730ec6013e3fc7d",
+        "rev": "cedd626e11b635470fa6f9fdb8ad79b0075dd7f9",
         "type": "github"
       },
       "original": {
@@ -165,6 +165,22 @@
         "type": "github"
       }
     },
+    "nixpkgs-framework-laptop-kmod-fix": {
+      "locked": {
+        "lastModified": 1792523237,
+        "narHash": "sha256-vGIdsyBeoHav5aYivtB2stw4Th1gDvUHOuIhC8GeS1U=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "82139be77c4868460084cc6d78a8412590ede8d4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "82139be77c4868460084cc6d78a8412590ede8d4",
+        "type": "github"
+      }
+    },
     "nixpkgs-nixos-unstable-small": {
       "locked": {
         "lastModified": 1792502884,
@@ -212,6 +228,7 @@
         "just-the-browser": "just-the-browser",
         "lanzaboote": "lanzaboote",
         "nixpkgs": "nixpkgs",
+        "nixpkgs-framework-laptop-kmod-fix": "nixpkgs-framework-laptop-kmod-fix",
         "nixpkgs-nixos-unstable-small": "nixpkgs-nixos-unstable-small",
         "xhmm": "xhmm"
       }
