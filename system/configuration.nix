@@ -356,7 +356,6 @@ import ../mkMerge${"'"}.nix lib [
         executable = true;
         destination = "/bin/${name}";
       }; in map mkFishScript [
-        ../supplementary/gamescope_
         ../supplementary/gamewrapper-opalvinyard
         # TODO: Hardware-agnostic
       ];
