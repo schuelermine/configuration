@@ -66,10 +66,7 @@ import ../mkMerge${"'"}.nix lib [
   }
   {
     # glossy boot
-    boot = {
-      initrd.systemd.enable = true;
-      plymouth.enable = true;
-    };
+    boot.plymouth.enable = true;
   }
   {
     # vt console
