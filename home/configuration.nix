@@ -166,10 +166,10 @@ import ../mkMerge${"'"}.nix lib [
         # musescore
         darktable
         # freecad
-        # amberol
+        amberol
         foliate
         gnome-podcasts
-        # audacity
+        audacity
         qbittorrent
         ausweisapp
         xpano
