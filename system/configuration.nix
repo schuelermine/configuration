@@ -520,6 +520,7 @@ import ../mkMerge${"'"}.nix lib [
       virtiofsd
     ];
     users.users.anselmschueler.extraGroups = [ "libvirtd" ];
+    environment.systemPackages = with pkgs; [ distrobox ];
   }
   {
     # programming
