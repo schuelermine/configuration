@@ -518,9 +518,9 @@ import ../mkMerge${"'"}.nix lib [
     };
     environment.systemPackages = with pkgs; [
       virtiofsd
+      distrobox
     ];
     users.users.anselmschueler.extraGroups = [ "libvirtd" ];
-    environment.systemPackages = with pkgs; [ distrobox ];
   }
   {
     # programming
