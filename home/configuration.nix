@@ -127,15 +127,17 @@ import ../mkMerge${"'"}.nix lib [
         "org/gnome/desktop/wm/preferences".disable-workarounds = true;
         "org/gnome/desktop/interface".text-scaling-factor = 1.25;
         "org/gnome/desktop/interface".cursor-size = 32;
+        "org/gnome/desktop/peripherals/touchpad".tap-to-click = false;
       };
     };
     gnome = {
       extensions.enabledExtensions = with pkgs.gnomeExtensions; [
-        copyous
+        # copyous
         blur-my-shell
         appindicator
         night-theme-switcher
         advanced-alttab-window-switcher
+        # dash-to-dock
       ];
       monospaceFont = {
         package = pkgs.source-code-pro;
