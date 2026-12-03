@@ -132,7 +132,7 @@ import ../mkMerge${"'"}.nix lib [
     };
     gnome = {
       extensions.enabledExtensions = with pkgs.gnomeExtensions; [
-        # copyous
+        copyous
         blur-my-shell
         appindicator
         night-theme-switcher
